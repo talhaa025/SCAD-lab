@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Team Collaboration Project</h1>
+    <p>This is Employee 1 (Talha) adding a paragraph.</p>
+    <h3>Task completed by Employee 1</h3>
+</body>
+</html>
